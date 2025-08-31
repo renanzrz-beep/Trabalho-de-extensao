@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Blitz Burguer Estoque</string>
+    <string name="add_item">Adicionar Item</string>
+    <string name="editar">Editar</string>
+    <string name="excluir">Excluir</string>
+    <string name="relatorios">Relatórios</string>
+    <string name="gerar_pdf">Gerar PDF (Lista de Compras)</string>
+    <string name="sem_itens">Nenhum item no limite de estoque.</string>
+</resources>

@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/layout_dialog_add_item.xml.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/layout/dialog_add_item.xml"
+    },
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/drawable_blitz_logo.png.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/drawable/blitz_logo.png"
+    },
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/drawable_ic_add_24.xml.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/drawable/ic_add_24.xml"
+    },
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/layout_activity_reports.xml.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/layout/activity_reports.xml"
+    },
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/drawable_ic_delete_24.xml.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/drawable/ic_delete_24.xml"
+    },
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/layout_item_estoque.xml.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/layout/item_estoque.xml"
+    },
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/layout_activity_main.xml.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/drawable_ic_edit_24.xml.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/drawable/ic_edit_24.xml"
+    },
+    {
+        "merged": "com.blitzburguer.estoque.app-release-37:/drawable_ic_chevron_right_24.xml.flat",
+        "source": "com.blitzburguer.estoque.app-main-38:/drawable/ic_chevron_right_24.xml"
+    }
+]
